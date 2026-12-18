@@ -1,6 +1,6 @@
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
-  vite-plus: 1.8.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
+  vite-plus: 1.11.1
 minimumReleaseAgeExclude:
   - jsdom@31.0.0
   - lucide-react@1.69.0
